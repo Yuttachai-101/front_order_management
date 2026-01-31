@@ -4,7 +4,9 @@ import AppLayout from "./layouts/AppLayout";
 import { Navigate } from "react-router-dom";
 import NotFound from "./components/PageNotFound";
 
-const DashBoardPage = lazy(() => import("./pages/dashboard/index"));
+const DashboardPage = lazy(() => import("./pages/dashboard/index"));
+const OrderPage = lazy(() => import("./pages/order/index"));
+const CustomerPage = lazy(() => import("./pages/customer/index"));
 
 const routes = [
   {
@@ -22,7 +24,36 @@ const routes = [
               </div>
             }
           >
-            <DashBoardPage />
+            <DashboardPage />
+          </Suspense>
+        ),
+      },
+
+      {
+        path: "/orders",
+        element: (
+          <Suspense
+            fallback={
+              <div>
+                <Loading />
+              </div>
+            }
+          >
+            <OrderPage />
+          </Suspense>
+        ),
+      },
+      {
+        path: "/customer",
+        element: (
+          <Suspense
+            fallback={
+              <div>
+                <Loading />
+              </div>
+            }
+          >
+            <CustomerPage />
           </Suspense>
         ),
       },

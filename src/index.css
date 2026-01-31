@@ -1,1 +1,15 @@
 @import "tailwindcss";
+
+@theme {
+  /* กำหนดเฉดสี Brand ทั้งหมด */
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9ebff;
+  --color-brand-200: #b3d6ff;
+  --color-brand-300: #7ab7ff;
+  --color-brand-400: #3d92ff;
+  --color-brand-500: #1b6fff;
+  --color-brand-600: #1457d6;
+  --color-brand-700: #1144ad;
+  --color-brand-800: #123a86;
+  --color-brand-900: #123264;
+}

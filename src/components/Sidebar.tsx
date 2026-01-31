@@ -25,7 +25,7 @@ const Sidebar = () => {
             className={({ isActive }) =>
               `flex items-center justify-between rounded-2xl px-4 py-3 text-sm font-medium transition ${
                 isActive
-                  ? "bg-brand-50 text-brand-700 shadow-sm"
+                  ? "bg-brand-50 text-brand-700 shadow-sm "
                   : "text-slate-600 hover:bg-slate-100"
               }`
             }
